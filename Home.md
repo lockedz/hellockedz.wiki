@@ -1,0 +1,1 @@
+![VeganScreenhot](https://github.com/lockedz/hellockedz/blob/master/KrippsBotExample.png)
